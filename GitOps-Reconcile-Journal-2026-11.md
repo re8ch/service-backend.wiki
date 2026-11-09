@@ -75,3 +75,16 @@ Latest completed Action: success at 2026-11-05T23:48:33Z; release evidence: Heal
 - Release: `435781500`
 - Kubernetes receipt: `gitops-events/release-7b479ff0-d962-11f1-8493-a028a370c747`
 
+## 2026-11-09T10:27:01+00:00 · re8ch/service-backend
+
+<!-- reconcile:re8ch/service-backend:42583098495:1 -->
+
+Latest completed Action: failure at 2026-11-09T08:06:18Z; release readback unavailable. Evidence: https://github.com/re8ch/service-backend/actions/runs/42583098495. Inspection: https://github.com/re8ch/service-backend/actions/runs/42600936653.
+
+- Source: `re8ch/service-backend`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `27f02d243616568268a4aaa2a0f0e6daf7e747d5`
+- Source run: `42583098495` (attempt 1)
+- Dedupe key: `re8ch/service-backend:42583098495:1`
+
