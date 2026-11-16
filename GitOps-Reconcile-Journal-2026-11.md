@@ -307,3 +307,16 @@ Latest completed Action: failure at 2026-11-15T20:47:12Z; release evidence: Fail
 - Source run: `43691992117` (attempt 2)
 - Dedupe key: `re8ch/service-backend:43691992117:2`
 
+## 2026-11-16T09:31:26+00:00 · re8ch/service-backend
+
+<!-- reconcile:re8ch/service-backend:43828018165:1 -->
+
+Latest completed Action: failure at 2026-11-16T08:17:02Z; release readback unavailable. Evidence: https://github.com/re8ch/service-backend/actions/runs/43828018165. Inspection: https://github.com/re8ch/service-backend/actions/runs/43840479948.
+
+- Source: `re8ch/service-backend`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `e77aff396f7bf0d93717f3db34bece27f9f3c21e`
+- Source run: `43828018165` (attempt 1)
+- Dedupe key: `re8ch/service-backend:43828018165:1`
+
