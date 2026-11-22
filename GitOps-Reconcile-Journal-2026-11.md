@@ -437,3 +437,29 @@ Latest completed Action: failure at 2026-11-21T08:42:48Z; release readback unava
 - Source run: `44884370560` (attempt 1)
 - Dedupe key: `re8ch/service-backend:44884370560:1`
 
+## 2026-11-22T11:57:23+00:00 · re8ch/service-backend
+
+<!-- reconcile:re8ch/service-backend:45001011124:1 -->
+
+Latest completed Action: success at 2026-11-22T08:21:29Z; release evidence: Degraded. Evidence: https://github.com/re8ch/service-backend/actions/runs/45001011124. Inspection: https://github.com/re8ch/service-backend/actions/runs/45019790855.
+- main-operations-ui-cluster-bootstrap sha256:f35bbc132a4a8acf42d8a17c8be10f6403ae9d53a9d0f5ef0e6b257b768040cc healthy health=healthy
+- main-data-storage-ops sha256:f6f588dfd010742cf2894c5443011719d237556cad2342a4a98452555e553d12 healthy health=healthy
+- main-data-storage-cloud-disk sha256:167c204f03928f4eefa72aa8837350692521cef0c0945d2ea84ed04d667d0589 healthy health=healthy
+- main-commerce-billing-cluster-bootstrap sha256:ddf477c4211ce120f7381f3b6a0a6dcf379f6ceda1275074292bf88f652d98a6 healthy health=healthy
+- main-operations-ui-headlamp sha256:dccbe650e54d5874a3e9fdc8fca360d9519da80af4e677647541b9742b951957 healthy health=healthy
+- main-tenant-runtime-scheduler-system sha256:ae1663709e4010bc119287f7d666d04bc3e5db263577c1c88e63e9302f4a8887 healthy health=healthy
+- main-data-storage-cluster-bootstrap sha256:753327a3e7ba369003a37958c545321ba83a9fd1e4f7cfb9e21e5fd7266578bb healthy health=healthy
+- main-operations-ui-kube-system sha256:23d6332dae80197e55c87f068dc337f2b29dd1e978e152c7650042a8750f3110 healthy health=healthy
+- main-tenant-runtime-scheduling-system sha256:63277ff9f03318a40d60ee5816b123f001f31e7ec3bb62dd4c4e85c4bf55f2ed healthy health=healthy
+- main-operations-ui-studio-toolkit sha256:574598f7574e1df9e47dabbafa4db56b42341d04216cb34b8065fba0738f7a2a healthy health=healthy
+- main-data-storage-pigsty-external sha256:2e91fca300ec00510b4f7d6e78a8c496951495709e1f3a5d06a2d82dee630735 healthy health=healthy
+- main-tenant-runtime-ai-operations sha256:4ab94b0a998ffdd319b5bccd390a37923ce94c345500f01bf5f4884b52ae7f91 degraded health=healthy
+- main-tenant-runtime-cluster-bootstrap sha256:5a89c3f69fbc470c121ff135b326a5c7b7ff9354c843c83c5a37928572e041d8 healthy health=healthy
+
+- Source: `re8ch/service-backend`
+- State: `Degraded`
+- Action: `Observe Only`
+- Revision: `42fdbb14285b646b34ef677e59769136cae19bf9`
+- Source run: `45001011124` (attempt 1)
+- Dedupe key: `re8ch/service-backend:45001011124:1`
+
