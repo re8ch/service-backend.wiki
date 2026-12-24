@@ -454,3 +454,27 @@ Latest completed Action: failure at 2026-12-23T07:40:04Z; release readback unava
 - Source run: `51273478890` (attempt 1)
 - Dedupe key: `re8ch/service-backend:51273478890:1`
 
+## 2026-12-24T07:50:40+00:00 · re8ch/service-backend
+
+<!-- reconcile:re8ch/service-backend:51535417195:1 -->
+
+Latest completed Action: failure at 2026-12-24T07:44:01Z. Resource state Degraded · healthy 10 · degraded 1 · unknown 0. Evidence: https://github.com/re8ch/service-backend/actions/runs/51535417195. Inspection: https://github.com/re8ch/service-backend/actions/runs/51539567803.
+- main-tenant-runtime-ai-operations sha256:65e2bb716900973acc982bd7da266bb737dff8b915edc73c29b4c7709614f191 healthy health=healthy
+- main-operations-ui-comfy-agent sha256:a5c857df7f15491ad89c8ade09fe240965ef493c327246d8c5cc822bc39657b6 healthy health=healthy
+- main-data-storage-pigsty-external sha256:2e91fca300ec00510b4f7d6e78a8c496951495709e1f3a5d06a2d82dee630735 healthy health=healthy
+- main-operations-ui-cluster-bootstrap sha256:f35bbc132a4a8acf42d8a17c8be10f6403ae9d53a9d0f5ef0e6b257b768040cc healthy health=healthy
+- main-operations-ui-studio-toolkit sha256:574598f7574e1df9e47dabbafa4db56b42341d04216cb34b8065fba0738f7a2a healthy health=healthy
+- main-data-storage-ops sha256:73f94148a36bd375816d500b2d5d18158787aaae4f8af5f2560b7a8e1dfe10a7 healthy health=healthy
+- main-operations-ui-headlamp sha256:d80ee0a364137dae19fac15254ce1dfffa9dbc94a50ad9bce5e6cc44eff4909a healthy health=healthy
+- main-operations-ui-kube-system sha256:23d6332dae80197e55c87f068dc337f2b29dd1e978e152c7650042a8750f3110 healthy health=healthy
+- main-tenant-runtime-cluster-bootstrap sha256:6667da70d02dea8a5ff09873a2dd0fccf434fc0cad617becaf13d5d4d66890e0 healthy health=healthy
+- main-tenant-runtime-platform-bootstrap-admission sha256:25d5c55d821022157112fd3a1f4d310f1e66c8a98591ef5b9630842f1836c148 healthy health=healthy
+- main-tenant-runtime-tenant-infrastructure sha256:68906d4bd2736a8cda24d71c5f3f0710d264b9b6cda0488e5763bbc32c48caa8 degraded health=healthy
+
+- Source: `re8ch/service-backend`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `b5dd0500d4c9e6f880fffcb0a9de4922367686dd`
+- Source run: `51535417195` (attempt 1)
+- Dedupe key: `re8ch/service-backend:51535417195:1`
+
